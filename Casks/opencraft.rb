@@ -1,6 +1,6 @@
 cask "opencraft" do
-  version "0.5.0"
-  sha256 "0271e028806757a7d5d369d396e8bb49d2fbe5f3e7544f39f5fd4e61a3d27c42"
+  version "0.6.0"
+  sha256 "ddc29b6fc89ea5e4bf5ba04c5d0c03d9f3772aba5a56d92438c82dfdb073c531"
 
   url "https://github.com/shantanugoel/OpenCraft/releases/download/v#{version}/OpenCraft-#{version}-arm64.dmg"
   name "OpenCraft"
