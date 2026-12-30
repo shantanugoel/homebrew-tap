@@ -1,6 +1,6 @@
 cask "opencraft" do
-  version "0.7.0"
-  sha256 "8e0eccd1167468afbad29ca17d4f5efd8050a09c2a01faa933d4d22cdf9b333b"
+  version "0.8.1"
+  sha256 "df5b89398f2c50a1d1cd0fab682d678688949dd25f37d8698f3e79fe695454a6"
 
   url "https://github.com/shantanugoel/OpenCraft/releases/download/v#{version}/OpenCraft-#{version}-arm64.dmg"
   name "OpenCraft"
@@ -13,7 +13,7 @@ cask "opencraft" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :sequoia
 
   app "OpenCraft.app"
   # The command-line client "opencraft ctl" (decision 0040, section 4). The
